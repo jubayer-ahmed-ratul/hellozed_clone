@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelloZed About</title>
+
+    <!-------TAILWIND CSS---------->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-----FONT AWESOME CDN----->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <style>
+        /* Custom styles for mobile responsiveness */
+        .robotofont {
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        
+        /* Mobile menu animation */
+        .mobile-menu {
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+        
+        /* Prevent horizontal overflow */
+        body {
+            overflow-x: hidden;
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Stats card hover effects */
+        .stat-card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] robotofont">
+
+    <!-- Mobile Menu Button (Hidden on larger screens) -->
+    <div class="fixed top-4 right-4 z-50 sm:hidden">
+        <button id="mobile-menu-button" class="text-white p-2 rounded-md bg-[#1e293b]">
+            <i class="fa fa-bars text-xl"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobile-menu" class="mobile-menu fixed inset-0 bg-[#0f172a] z-40 flex flex-col items-center justify-center space-y-8 transform -translate-y-full opacity-0">
+        <a href="index.html" class="text-white text-2xl">Home</a>
+        <a href="portfolio.html" class="text-white text-2xl">Portfolio</a>
+        <a href="about.html" class="text-white text-2xl">About</a>
+        <a href="#" class="text-white text-2xl">Contact</a>
+        
+        <div class="flex text-white mt-8">
+            <button class="bg-[#22c55e] px-5 py-2 rounded-s-lg">English</button>
+            <button class="px-5 py-2 rounded-r-lg border border-white">বাংলা</button>
+        </div>
+    </div>
+
+    <!--HEADER SECTION-->
+    <header class="fixed top-0 left-0 w-full bg-[#0f172a] border-b border-gray-600 z-50">
+        <div class="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between p-4 space-y-4 sm:space-y-0">
+            <div class="flex gap-2 items-center">
+                <img class="w-7" src="images/logo.png" alt="HelloZed Logo">
+                <h1 class="text-white text-xl sm:text-2xl font-bold">HelloZed</h1>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4 text-white">
+                <a href="index.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">Home</a>
+                <a href="portfolio.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">Portfolio</a>
+                <a href="about.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">About</a>
+                <a href="contact.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">Contact</a>
+            </div>
+
+            <div class="flex text-white">
+                <button class="bg-[#22c55e] px-3 py-1 rounded-s-lg text-sm md:text-base">English</button>
+                <button class="px-3 py-1 rounded-r-lg border border-white text-sm md:text-base">বাংলা</button>
+            </div>
+        </div>
+    </header>
+
+    <!-------BANNER SECTION--------->
+    <section class="pt-28 pb-10 text-center max-w-[1200px] mx-auto px-4 flex flex-col items-center">
+        <div class="p-2 border border-[#7bf1a8] max-w-[280px] sm:w-[300px] rounded-xl mt-2 flex items-center justify-around bg-[#0f2a29]">
+            <i class="fa-solid fa-circle text-[#1edc5f] text-xs mr-2"></i>
+            <p class="text-[#7bf1a8] text-sm">Get to Know Us</p>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-[60px] lg:text-[70px] mt-10 font-medium text-white">Passionate <br> <span class="text-[#1ec269]">Innovators</span></h1>
+        <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-2xl mt-5 text-center">We're a team of creative technologists dedicated to building exceptional digital experiences that make a real difference in the world.</h3>
+
+        <i class="fa-solid fa-arrow-down mt-8 text-[#1edc5f] text-2xl animate-bounce"></i>
+    </section>
+
+    <!-------STORY SECTION--------->
+    <section class="p-5 bg-[#151f33]">
+        <div class="max-w-[1200px] mx-auto">
+            <h1 class="text-4xl sm:text-5xl md:text-[60px] lg:text-[70px] mt-10 font-medium text-white">Our Story</h1>
+            
+            <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-xl mt-5">Founded in 2020, HelloZed emerged from a simple belief: technology should empower businesses to achieve extraordinary things. What started as a small team of passionate developers has grown into a full-service digital agency trusted by companies worldwide.</h3>
+            
+            <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-xl mt-5">Our journey began when our founders noticed a gap in the market for truly innovative, user-centric software solutions. Too many businesses were settling for cookie-cutter applications that did not reflect their unique vision or serve their specific needs.</h3>
+            
+            <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-xl mt-5">Today, we are proud to have helped hundreds of businesses transform their digital presence and achieve remarkable growth through our custom software solutions.</h3>
+
+            <div class="mt-20 mb-20 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="bg-[#233045] p-5 rounded-3xl stat-card">
+                    <h1 class="text-[#1edc5f] font-bold text-4xl sm:text-5xl">150+</h1>
+                    <p class="text-white text-lg sm:text-xl">PROJECTS COMPLETED</p>
+                </div>
+
+                <div class="bg-[#233045] p-5 rounded-3xl stat-card">
+                    <h1 class="text-[#1edc5f] font-bold text-4xl sm:text-5xl">50+</h1>
+                    <p class="text-white text-lg sm:text-xl">Happy Clients</p>
+                </div>
+                
+                <div class="bg-[#233045] p-5 rounded-3xl stat-card">
+                    <h1 class="text-[#1edc5f] font-bold text-4xl sm:text-5xl">5+</h1>
+                    <p class="text-white text-lg sm:text-xl">Years Experience</p>
+                </div>
+
+                <div class="bg-[#233045] p-5 rounded-3xl stat-card">
+                    <h1 class="text-[#1edc5f] font-bold text-4xl sm:text-5xl">24/7</h1>
+                    <p class="text-white text-lg sm:text-xl">Support Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-------LEADERS SECTION--------->
+    <section class="pt-16 pb-10 text-center max-w-[1200px] mx-auto px-4 flex flex-col items-center">
+        <div class="p-2 border border-[#7bf1a8] max-w-[280px] sm:w-[300px] rounded-xl mt-2 flex items-center justify-around bg-[#0f2a29]">
+            <i class="fa-solid fa-circle text-[#1edc5f] text-xs mr-2"></i>
+            <p class="text-[#7bf1a8] text-sm">Leadership Excellence</p>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-[60px] lg:text-[70px] mt-10 font-medium text-white">Meet Our <br> <span class="text-[#1ec269]">Visionary Leaders</span></h1>
+        <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-2xl mt-5 text-center">The exceptional minds driving innovation and excellence at HelloZed. Each leader brings unique expertise and unwavering commitment to our shared vision.</h3>
+
+        <i class="fa-solid fa-arrow-down mt-8 text-[#1edc5f] text-2xl animate-bounce"></i>
+    </section>
+
+    <!-------STATS SECTION-------->
+    <section class="text-white mt-5 pb-20 px-4">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-bolt text-2xl"></i></div>
+                    <h1 class="text-2xl font-bold mt-5">500+</h1>
+                    <p class="mt-5 text-[#8391a5] text-xl">Projects Delivered</p>
+                </div>
+
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa-regular fa-lightbulb text-2xl"></i></div>
+                    <h1 class="text-2xl font-bold mt-5">100+</h1>
+                    <p class="mt-5 text-[#8391a5] text-xl">Happy Clients</p>
+                </div>
+
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-lock text-2xl"></i></div>
+                    <h1 class="text-2xl font-bold mt-5">10+</h1>
+                    <p class="mt-5 text-[#8391a5] text-xl">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-------MISSION & VALUES SECTION--------->
+    <section class="bg-[#151f33] pt-10 pb-20 px-4">
+        <div class="max-w-[1200px] mx-auto">
+            <h1 class="text-4xl sm:text-5xl md:text-[60px] lg:text-[70px] mt-10 font-medium text-white text-center">Our Mission & Values</h1>
+            <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-2xl mt-5 text-center">We're driven by core principles that guide everything we do and shape the solutions we create.</h3>
+
+            <!-- OUR MISSION -->
+            <div class="bg-[#101829] pt-8 pb-8 border-2 border-[#1c2e3e] rounded-lg mt-10 md:mt-15 mx-auto max-w-4xl">
+                <h1 class="text-2xl sm:text-3xl md:text-4xl mt-5 font-medium text-white text-center">Our Mission</h1>
+                <h3 class="text-[#8391a5] text-lg sm:text-xl md:text-xl mt-5 text-center px-4">To empower businesses with innovative technology solutions that drive growth, enhance user experiences, and create lasting value in an ever-evolving digital landscape.</h3>
+            </div>
+
+            <!-------VALUES CARDS-------->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16 p-4 text-white">
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-bolt text-2xl"></i></div>
+                    <h1 class="text-xl md:text-2xl font-bold mt-5">Innovation</h1>
+                    <p class="mt-5 text-lg">We embrace technologies and creative approaches to solve complex challenges.</p>
+                </div>
+
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa-regular fa-lightbulb text-2xl"></i></div>
+                    <h1 class="text-xl md:text-2xl font-bold mt-5">Quality</h1>
+                    <p class="mt-5 text-lg">We never compromise on quality, delivering robust and reliable solutions that stand the test of time.</p>
+                </div>
+
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-users text-2xl"></i></div>
+                    <h1 class="text-xl md:text-2xl font-bold mt-5">Collaboration</h1>
+                    <p class="mt-5 text-lg">We work closely with our clients as partners, ensuring their vision guides every decision we make.</p>
+                </div>
+
+                <div class="bg-[#1c2e3e] p-5 rounded-3xl stat-card">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-chart-line text-2xl"></i></div>
+                    <h1 class="text-xl md:text-2xl font-bold mt-5">Growth</h1>
+                    <p class="mt-5 text-lg">We're committed to continuous learning and helping our clients achieve sustainable business growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-----FOOTER SECTION---------->
+    <footer class="bg-[#1e293b] pt-16 md:pt-20">
+        <div class="max-w-[1200px] mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between gap-10">
+                <div class="max-w-md">
+                    <div class="flex items-center gap-3">
+                        <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa-solid fa-h text-white text-2xl"></i></div>
+                        <h1 class="text-white text-2xl font-bold">HelloZed</h1>
+                    </div>
+                    <p class="text-[#8391a5] text-base md:text-xl mt-5">We create innovative software solutions that transform businesses and drive growth through cutting-edge technology.</p>
+                </div>
+
+                <div>
+                    <h1 class="text-white text-xl md:text-2xl font-bold mb-5">Quick Links</h1>
+                    <ul class="text-[#8391a5] space-y-2">
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="index.html">Home</a></li>
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="portfolio.html">Portfolio</a></li>
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="about.html">About</a></li>
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div> 
+                    <h1 class="text-white text-xl md:text-2xl font-bold mb-5">Services</h1>
+                    <ul class="text-[#8391a5] space-y-2"> 
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="#">Web Development</a></li>
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="#">Mobile Apps</a></li>
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="#">E-commerce</a></li>
+                        <li><a class="text-base md:text-xl hover:text-white transition-colors" href="#">Custom Software</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-10 border-gray-600">
+        
+            <div class="text-[#8391a5] flex flex-col md:flex-row justify-between items-center gap-5 pb-10">
+                <div class="text-base text-center md:text-left">© 2025 HelloZed. All rights reserved.</div>
+                <div class="flex flex-wrap gap-4 justify-center text-sm md:text-base">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">Cookies Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   
+
+</body>
+</html>

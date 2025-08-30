@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!------CSS------>
+    <link rel="stylesheet" href="style.css">
+
+    <!-------TAILWIND CSS---------->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-----FONT AWASOME CDN----->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-[#0f172a] robotofont">
+
+    <!--HEADER SECTION-->
+   <header class="fixed top-0 left-0 w-full bg-[#0f172a] border-b border-gray-600 z-50">
+        <div class="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between p-4 space-y-4 sm:space-y-0">
+            <div class="flex gap-2 items-center">
+                <img class="w-7" src="images/logo.png" alt="HelloZed Logo">
+                <h1 class="text-white text-xl sm:text-2xl font-bold">HelloZed</h1>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4 text-white">
+                <a href="index.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">Home</a>
+                <a href="portfolio.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">Portfolio</a>
+                <a href="about.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">About</a>
+                <a href="contact.html" class="px-2 py-1 hover:text-[#22c55e] transition-colors">Contact</a>
+            </div>
+
+            <div class="flex text-white">
+                <button class="bg-[#22c55e] px-3 py-1 rounded-s-lg text-sm md:text-base">English</button>
+                <button class="px-3 py-1 rounded-r-lg border border-white text-sm md:text-base">বাংলা</button>
+            </div>
+        </div>
+    </header>
+
+    <!-------BANNER SECTION--------->
+    <section class="pt-28 text-center max-w-[1200px] mx-auto px-4 flex flex-col items-center">
+        <div class="p-1 border-1 border-[#7bf1a8] w-[300px] rounded-xl mt-2 flex items-center justify-around bg-[#0f2a29]">
+            <i class="fa-solid fa-circle text-[#1edc5f]"></i>
+            <p class="text-[#7bf1a8]">Trusted by 500+ Companies Worldwide</p>
+        </div>
+
+        <h1 class="text-[60px] md:text-[70px] mt-10 font-medium text-white">The Future of <br> <span class="text-[#1ec269]">Digital Innovation</span></h1>
+        <h3 class="text-[#8391a5] text-2xl">We build world-class software solutions that transform businesses and drive <br> exponential growth. From concept to deployment, we're your technology <br> partner for the next decade.</h3>
+
+        <div class="mt-10 flex flex-col md:flex-row gap-5 font-semibold items-center">
+            <button class="flex justify-between gap-5 items-center px-5 md:px-8 py-5 rounded-xl bg-gradient-to-r from-green-400 to-emerald-700 text-white">
+                <p>Start Your Project</p>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="flex justify-between gap-5 items-center px-8 py-5 rounded-xl bg-[#1b273a] text-white">
+                <p>View Our Work</p>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+        </div>
+
+        <!----COMPANIES----->
+        <p class="mt-10 text-[20px] text-[#99a1af]">Trusted by industry leaders</p>
+        
+        <ul class="flex flex-wrap justify-center gap-7 mt-5 text-[#9cafce] text-2xl font-semibold">
+            <li>Block, Inc.</li>
+            <li>Stripe</li>
+            <li>Airbnb</li>
+            <li>Praasad Group</li>
+        </ul>
+        <i class="fa-solid fa-arrow-down mt-3 text-[#1edc5f] text-2xl"></i>
+    </section>
+
+    <!---------BUILD MODERN SECTION-------->
+    <section class="text-white bg-[#182337] mt-10 pb-20 pt-20 ">
+        <h1 class="text-center text-[60px] md:text-[70px] font-medium">Built for the <span class="text-[#1ec269]">Modern Web</span></h1>
+        <h3 class="text-center text-[#8391a5] text-2xl">Experience the next generation of web technology with our cutting-edge <br> solutions</h3>
+
+        <!-------cards container-->
+        <div class="card-section mt-20 flex flex-col md:flex-row justify-around">
+            <!--cards-->
+            <div class="bg-[#1c2e3e] max-w-[400px] p-5 rounded-3xl ">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl "><i class="fa fa-bolt text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">Lightning Performance</h1>
+                <p class="mt-5 text-[#8391a5] text-xl">Experience blazing-fast loading times with our optimized architecture. Sub-second page loads guaranteed.</p>
+            </div>
+
+            <div class="bg-[#1c2e3e] max-w-[400px] p-5 rounded-3xl ">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl "><i class="fa-regular fa-lightbulb text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">AI-Powered Insights</h1>
+                <p class="mt-5 text-[#8391a5] text-xl">Leverage machine learning algorithms to gain actionable insights and automate complex business processes.</p>
+            </div>
+
+            <div class="bg-[#1c2e3e] max-w-[400px] p-5 rounded-3xl ">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl "><i class="fa fa-lock text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">Enterprise Security</h1>
+                <p class="mt-5 text-[#8391a5] text-xl">Bank-level encryption and security protocols protect your data with military-grade protection standards.</p>
+            </div>
+        </div>
+
+        <!-------SOME NUMBERS-------->
+<div class="mt-20 flex flex-wrap justify-center gap-15  md:gap-40 text-center">
+<div class="flex justify-between">
+        <div class="w-1/2 sm:w-1/4 px-2">
+        <h1 class="text-[40px] md:text-[70px]  font-bold">500+</h1>
+        <p class="text-[#8391a5] text-xl">Projects Delivered</p>
+    </div>
+    <div class="w-1/2 sm:w-1/4 px-2">
+        <h1 class="text-[40px] md:text-[70px]  font-bold">99.9%</h1>
+        <p class="text-[#8391a5] text-xl">Uptime SLA</p>
+    </div>
+</div>
+    <div class="flex justify-between">
+        <div class="w-1/2 sm:w-1/4 px-2">
+        <h1 class="text-[40px] md:text-[70px]  font-bold">24/7</h1>
+        <p class="text-[#8391a5] text-xl">Expert Support</p>
+    </div>
+    <div class="w-1/2 sm:w-1/4 px-2">
+        <h1 class="text-[40px] md:text-[70px]  font-bold">50+</h1>
+        <p class="text-[#8391a5] text-xl">Countries Served</p>
+    </div>
+    </div>
+</div>
+
+
+
+    </section>
+
+    <!-----SERVICES SECTION------>
+    <section class="text-white mt-20 max-w-[1600px] mx-auto ">
+        <div class="max-w-[1500px] mx-auto">
+            <h1 class="text-center text-[60px] md:text-[70px] font-medium">Our Services</h1>
+            <h3 class="text-center text-[#8391a5] text-2xl">Experience the next generation of web technology with our cutting-edge <br> solutions</h3>
+        </div>
+
+        <!--------CARD SECTION--------->
+        <div class="flex flex-wrap justify-center gap-5 mt-20 mb-20">
+            <!-- each card centered -->
+            <div class="bg-gradient-to-br from-gray-50 to-white dark:from-slate-800 dark:to-slate-700 border-1 max-w-[400px] p-5 rounded-3xl ">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl "><i class="fa fa-code text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">Web Development</h1>
+                <p class="mt-5 text-[#8391a5] text-lg">Modern, responsive websites and web applications built with cutting-edge technologies and best practices.</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-gray-50 to-white dark:from-slate-800 dark:to-slate-700 border-1 max-w-[400px] p-5 rounded-3xl">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-mobile text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">Mobile Apps</h1>
+                <p class="mt-5 text-[#8391a5] text-lg">Native and cross-platform mobile applications that deliver exceptional user experiences across all devices.</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-gray-50 to-white dark:from-slate-800 dark:to-slate-700 border-1 max-w-[400px] p-5 rounded-3xl">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-lock text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">E-commerce</h1>
+                <p class="mt-5 text-[#8391a5] text-lg">Powerful e-commerce solutions that drive sales and provide seamless shopping experiences.</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-gray-50 to-white dark:from-slate-800 dark:to-slate-700 border-1 max-w-[400px] p-5 rounded-3xl">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-wifi text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">API Integration</h1>
+                <p class="mt-5 text-[#8391a5] text-lg">Modern, responsive websites and web applications built with cutting-edge technologies and best practices.</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-gray-50 to-white dark:from-slate-800 dark:to-slate-700 border-1 max-w-[400px] p-5 rounded-3xl">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-lock text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">Web Development</h1>
+                <p class="mt-5 text-[#8391a5] text-lg">Seamlessly connect your applications with third-party services and create robust ecosystems.</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-gray-50 to-white dark:from-slate-800 dark:to-slate-700 border-1 max-w-[400px] p-5 rounded-3xl">
+                <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa fa-lock text-2xl"></i></div>
+                <h1 class="text-2xl font-bold mt-5">Cloud Solutions</h1>
+                <p class="mt-5 text-[#8391a5] text-lg">Scalable cloud infrastructure and migration services to optimize performance and reduce costs.</p>
+            </div>
+        </div>
+
+        <!-----ready to transform-->
+        <div class="text-center flex flex-col items-center">
+            <h1 class="text-[60px] md:text-[70px] mt-10 font-medium">Ready to Transform Your Business?</h1>
+            <h3 class="text-[#8391a5] text-2xl">Join hundreds of successful companies who have accelerated their growth with our innovative solutions</h3>
+
+            <div class="mt-10 flex flex-col md:flex-row gap-5 font-semibold items-center">
+                <button class="flex justify-between gap-5 items-center px-8 py-5 rounded-xl">
+                    <p>Get Started Today</p>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <button class="flex justify-between gap-5 items-center px-8 py-5 rounded-xl bg-[#1b273a]">
+                    <p>View Case Studies</p>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-----FOOTER SECTION---------->
+    <footer class="bg-[#1e293b] mt-20">
+        <div class="flex flex-col md:flex-row justify-between  gap-10 max-w-[1200px] mx-auto pt-20">
+
+            <div>
+                <div class="flex items-center gap-3 ">
+                    <div class="icon bg-[#111828] w-[60px] h-[60px] flex items-center justify-center rounded-xl"><i class="fa-solid fa-h text-white text-2xl"></i></div>
+                    <h1 class="text-white text-2xl font-bold mt-5 mb-5">HelloZed</h1>
+                </div>
+                <p class="text-[#8391a5] text-xl">We create innovative software solutions that transform <br> businesses and drive growth through cutting-edge <br>technology.</p>
+            </div>
+
+            <div>
+                <h1 class="text-white text-2xl font-bold mt-5 mb-5">Quick Links</h1>
+                <ul class="text-[#8391a5]">
+                    <li><a class="text-xl" href="index.html">Home</a></li>
+                    <li><a class="text-xl" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="text-xl" href="about.html">About</a></li>
+                    <li><a class="text-xl" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div> 
+                <h1 class="text-white text-2xl font-bold mb-5 mt-5">Services</h1>
+                <ul class="text-[#8391a5]"> 
+                    <li><a class="text-xl" href="">Web Development</a></li>
+                    <li><a class="text-xl" href="">Mobile Apps</a></li>
+                    <li><a class="text-xl" href="">E-commerce</a></li>
+                    <li><a class="text-xl" href="">Custom Software</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="m-10 text-gray-600">
+       
+        <div class="text-[#8391a5] flex flex-col md:flex-row justify-center items-center gap-5 pb-10">
+            <div>© 2025 HelloZed. All rights reserved.</div>
+            <div class="flex flex-wrap gap-5 justify-center">
+                <a href="">Privacy Policy</a>
+                <a href="">Terms of Service</a>
+                <a href="">Terms of Purchase & Service</a>
+                <a href="">Cookies Policy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
